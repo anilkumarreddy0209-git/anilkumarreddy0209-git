@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Anilkumar Reddy
 
-<!--
-**anilkumarreddy0209-git/anilkumarreddy0209-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Software Engineer | Proficient in Java, Python, HTML, CSS & SQL  
+Enthusiastic about Problem-Solving and Continuous Learning 
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Computer Science graduate from GITAM Univerity with a strong foundation in Core Java, Python, SQL, HTML, and CSS  
+- 🌱 Currently learning Data Engineering
+
+
+---
+
+## 🧰 Tech Stack
+
+**Languages:**  
+- Java  
+- Python  
+- SQL  
+
+**Web:**  
+- HTML  
+- CSS   
+
+---
+
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/anilkumar-reddy-86a4a223b/  
+- 📫 Open to learning, collaboration, and opportunities  
+
+---
+
+⭐ *Thanks for visiting my profile! Feel free to check out my repositories and share feedback.*
