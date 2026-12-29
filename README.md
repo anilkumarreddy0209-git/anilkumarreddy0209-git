@@ -18,6 +18,35 @@
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
 
+# Projects
+## 1. 🏥 [Hospital-Management-System](https://github.com/anilkumarreddy0209-git/Hospital-Management-System)
+
+   Hospital Management System Using Spring Boot
+
+   Developed a backend application to manage hospital operations.
+
+   Implemented RESTful APIs for managing patients, doctors, departments, appointments and medical records.
+
+   Used Spring Boot, Spring Data JPA and Hibernate for backend development.
+
+   Integrated PostgreSQL for database management.
+
+ 💻 Tech Stack: Java | Spring Boot | Spring Data JPA | Hibernate | PostgreSQL | REST APIs
+
+## 2. 🌧️ [RainFall-Forecasting](https://github.com/anilkumarreddy0209-git/RainFall-Forecasting)
+
+  Development of a Deep Learning Model for Rainfall Forecasting
+
+  Developed a rainfall forecasting model using BiLSTM and Attention mechanism.
+
+  Processed historical rainfall data using Python, Pandas and NumPy.
+
+  Predicted rainfall for the next 12 months using TensorFlow and Keras.
+
+  Visualized historical trends and future predictions using Matplotlib.
+
+💻 Tech Stack: Python | TensorFlow | BiLSTM | Attention | Pandas | NumPy | Matplotlib
+
 ⭐ *Thanks for visiting my profile! Feel free to check out my repositories and share feedback.*
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
