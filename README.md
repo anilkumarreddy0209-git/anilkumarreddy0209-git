@@ -2,9 +2,6 @@
 👋 Hi, I'm Anil Kumar Reddy!<br><br>🚀 Aspiring Data Engineer | Software Developer | Tech Enthusiast<br><br>I'm a Computer Science Engineering graduate passionate about building scalable data solutions and developing efficient software applications.<br><br>I have a strong foundation in Python, Java, SQL, Big Data technologies, and Microsoft Azure. I enjoy working with data pipelines, ETL processes, distributed data processing, and backend development.
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/bhoomireddigarianilkumarreddy) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anilkumarreddy0209@gmail.com) 
-
 # 💻 Tech Stack:
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white)
 
@@ -47,6 +44,14 @@
 
 💻 Tech Stack: Python | TensorFlow | BiLSTM | Attention | Pandas | NumPy | Matplotlib
 
+## 📫 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/bhoomireddigarianilkumarreddy)
+
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anilkumarreddy0209@gmail.com) 
+
 ⭐ *Thanks for visiting my profile! Feel free to check out my repositories and share feedback.*
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+
